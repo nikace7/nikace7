@@ -43,6 +43,12 @@ Multi-tenant parking operations for car parks that take cash at the gate.
 - A PostgreSQL exclusion constraint stops two customers holding the same bay. Money is integer paisa throughout, with 610 backend tests.
 - Django, DRF, PostgreSQL, React, TypeScript.
 
+### [Scaelmedia Ops](https://github.com/nikace7/scaelmedia-ops)
+Self-hosted cold outreach and client delivery for Scaelmedia, a Klaviyo retention agency, at $0 a month in software.
+- Mail leaves only through Google Workspace and Microsoft 365 APIs over OAuth, behind a Cloudflare Tunnel, because a home IP sending on port 25 is blocklisted before the first email. No open or click tracking, and no links in the first email.
+- Lead prep checks syntax and MX records without probing mail servers, keeps one contact per brand, and splits leads by track, time zone and compliance tier across 13 countries. A DNS audit grades SPF, DKIM, DMARC and the brand redirect, and the capacity planner refuses more than 25 sends per inbox a day.
+- Docker Compose (Quickly, PostgreSQL, Ollama, cloudflared), Python.
+
 ### [ParkBuddy](https://github.com/nikace7/parkbuddy)
 Geospatial parking search and reservations with GeoDjango, PostGIS, Khalti payments and a PyTorch Nepali chatbot.
 
