@@ -43,12 +43,6 @@ Multi-tenant parking operations for car parks that take cash at the gate.
 - A PostgreSQL exclusion constraint stops two customers holding the same bay. Money is integer paisa throughout, with 610 backend tests.
 - Django, DRF, PostgreSQL, React, TypeScript.
 
-### [Scaelmedia Ops](https://github.com/nikace7/scaelmedia-ops)
-Self-hosted cold outreach and client delivery for Scaelmedia, a Klaviyo retention agency, at $0 a month in software.
-- Mail leaves only through Google Workspace and Microsoft 365 APIs over OAuth, behind a Cloudflare Tunnel, because a home IP sending on port 25 is blocklisted before the first email. No open or click tracking, and no links in the first email.
-- Lead prep checks syntax and MX records without probing mail servers, keeps one contact per brand, and splits leads by track, time zone and compliance tier across 13 countries. A DNS audit grades SPF, DKIM, DMARC and the brand redirect, and the capacity planner refuses more than 25 sends per inbox a day.
-- Docker Compose (Quickly, PostgreSQL, Ollama, cloudflared), Python.
-
 ### [ParkBuddy](https://github.com/nikace7/parkbuddy)
 Geospatial parking search and reservations with GeoDjango, PostGIS, Khalti payments and a PyTorch Nepali chatbot.
 
@@ -57,11 +51,12 @@ A TensorFlow/Keras CNN that screens pelvic ultrasound images.
 
 ---
 
-## Production work (private code)
+## Private code
 
-These belong to clients or my employer, so the code stays private. Case studies are on [nikeshkhatri.com.np](https://nikeshkhatri.com.np).
+Most of these belong to clients or my employer, so the code stays private. Case studies are on [nikeshkhatri.com.np](https://nikeshkhatri.com.np).
 
 - **Garment Manufacturing ERP** (my own, sole engineer). Built the full order-to-ledger chain and took it live in a factory in September 2026. Production data showed which modules were never used, so I removed about 32,000 lines and kept cutting, piece-rate pay, stock and deliveries posting to one double-entry ledger. Floor actions save offline and sync idempotently. 261 merged PRs.
+- **[Scaelmedia Ops](https://nikeshkhatri.com.np/work/scaelmedia-ops)** (my own, sole engineer). Self-hosted cold outreach and client delivery for Scaelmedia, a Klaviyo retention agency, at $0 a month in software. Mail leaves only through Google Workspace and Microsoft 365 APIs over OAuth, behind a Cloudflare Tunnel, because a home IP sending on port 25 is blocklisted before the first email. No open or click tracking, and no links in the first email. Lead prep checks syntax and MX records without probing mail servers, keeps one contact per brand, and splits leads across 13 countries by track and time zone, tagging each with a compliance tier. A DNS audit grades SPF, DKIM, DMARC and the brand redirect, and the capacity planner refuses more than 25 sends per inbox a day. Docker Compose (Quickly, PostgreSQL, Ollama, cloudflared), Python.
 - **Digital File Tracking System** (Goodwish). Replaced paper registries for a public enterprise: *Darta*, *Chalani* and *Tippani* workflows with strict departmental permissions and an audit trail.
 - **Attendance & Payroll SaaS** (Goodwish). Multi-tenant attendance from ADMS terminals, payroll and Nepali tax rules.
 - **SaaS Parking Platform** (Goodwish). Gate check-in and check-out, tariffs, Khalti payments and multi-tenant revenue reports.
